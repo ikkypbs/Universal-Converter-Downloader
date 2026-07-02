@@ -1,0 +1,6 @@
+{
+  "name": "Universal Converter & Downloader",
+  "description": "All-in-One Productivity Hub to edit image sizes, convert file formats, and download videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
